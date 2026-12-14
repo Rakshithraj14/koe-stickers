@@ -5,4 +5,4 @@
 :HL["/_next/static/media/satoshi_500-s.p.1jgchyhj64537.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/satoshi_700-s.p.2_-zzs2una4mm.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"oLvHMrsBsEHfdmK3SmJTC","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"TN_6zDqPgW1WNCQq_6OQJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
